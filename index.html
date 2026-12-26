@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#eee4d4">
+    <meta name="description" content="A little museum made with love, for Hana.">
+
+    <title>The Little Museum of Us</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         ENTRANCE
+    ========================== -->
+
+    <section id="entrance" class="entrance">
+
+        <div class="entrance-overlay"></div>
+
+        <div class="entrance-content">
+
+            <p class="eyebrow">EST. DECEMBER 15, 2025</p>
+
+            <h1>
+                The Little<br>
+                <span>Museum of Us</span>
+            </h1>
+
+            <div class="entrance-divider">
+                <span></span>
+                <span class="divider-star">✦</span>
+                <span></span>
+            </div>
+
+            <p class="entrance-description">
+                A collection of moments, memories,<br>
+                and everything in between.
+            </p>
+
+            <p class="dedication">
+                Made with love, especially for Hana.
+            </p>
+
+            <button id="enter-button" class="enter-button">
+                <span>ENTER THE MUSEUM</span>
+                <span class="button-arrow">→</span>
+            </button>
+
+            <p class="entrance-footer">
+                PLEASE ENJOY YOUR VISIT
+            </p>
+
+        </div>
+
+        <div class="entrance-bottom">
+            <span>REIVAN & HANA</span>
+            <span>ONE YEAR OF US · 2026</span>
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         MUSEUM
+    ========================== -->
+
+    <main id="museum" class="museum hidden">
+
+        <!-- Header -->
+
+        <header class="museum-header">
+
+            <a href="#" class="museum-brand" data-room="home">
+                <span class="brand-icon">✦</span>
+                <span>THE LITTLE MUSEUM OF US</span>
+            </a>
+
+            <div class="header-right">
+                <span class="header-date">
+                    DECEMBER 15, 2026
+                </span>
+
+                <button id="music-toggle" class="music-toggle" aria-label="Toggle background music">
+                    <span>♫</span>
+                    <span id="music-label">MUSIC OFF</span>
+                </button>
+            </div>
+
+        </header>
+
+
+        <!-- Main Navigation -->
+
+        <nav class="museum-navigation" aria-label="Museum rooms">
+
+            <button class="nav-item active" data-room="home">
+                HOME
+            </button>
+
+            <button class="nav-item" data-room="beginning">
+                THE BEGINNING
+            </button>
+
+            <button class="nav-item" data-room="memories">
+                OUR MEMORIES
+            </button>
+
+            <button class="nav-item" data-room="little-things">
+                LITTLE THINGS
+            </button>
+
+            <button class="nav-item" data-room="soundtrack">
+                SOUNDTRACK
+            </button>
+
+            <button class="nav-item" data-room="letter">
+                A LETTER
+            </button>
+
+            <button class="nav-item" data-room="future">
+                NEXT CHAPTER
+            </button>
+
+        </nav>
+
+
+        <!-- Museum Home -->
+
+        <section id="room-home" class="room active-room">
+
+            <div class="welcome-section">
+
+                <p class="eyebrow">WELCOME TO OUR LITTLE WORLD</p>
+
+                <h2>
+                    Every little thing<br>
+                    <em>has a story.</em>
+                </h2>
+
+                <p class="welcome-description">
+                    Some moments may seem ordinary to the world,
+                    but they mean everything to us.
+
+                    This little museum is a place where I keep
+                    all the things I never want to forget.
+                </p>
+
+                <div class="welcome-signature">
+                    <span>With love,</span>
+                    <span class="signature-name">Reivan.</span>
+                </div>
+
+            </div>
+
+
+            <!-- Museum Room Cards -->
+
+            <div class="rooms-section">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">EXPLORE THE COLLECTION</p>
+                        <h3>Our little rooms</h3>
+                    </div>
+
+                    <span class="collection-number">
+                        06 COLLECTIONS
+                    </span>
+                </div>
+
+
+                <div class="room-grid">
+
+                    <button class="room-card" data-room="beginning">
+                        <span class="room-number">01</span>
+                        <span class="room-symbol">⌛</span>
+                        <span class="room-title">The Beginning</span>
+                        <span class="room-subtitle">
+                            Where our story began
+                        </span>
+                        <span class="room-arrow">↗</span>
+                    </button>
+
+
+                    <button class="room-card" data-room="memories">
+                        <span class="room-number">02</span>
+                        <span class="room-symbol">▧</span>
+                        <span class="room-title">Our Memories</span>
+                        <span class="room-subtitle">
+                            Moments worth keeping
+                        </span>
+                        <span class="room-arrow">↗</span>
+                    </button>
+
+
+                    <button class="room-card" data-room="little-things">
+                        <span class="room-number">03</span>
+                        <span class="room-symbol">♡</span>
+                        <span class="room-title">Little Things About You</span>
+                        <span class="room-subtitle">
+                            Things I adore about you
+                        </span>
+                        <span class="room-arrow">↗</span>
+                    </button>
+
+
+                    <button class="room-card" data-room="soundtrack">
+                        <span class="room-number">04</span>
+                        <span class="room-symbol">♫</span>
+                        <span class="room-title">Our Soundtrack</span>
+                        <span class="room-subtitle">
+                            Songs that remind me of us
+                        </span>
+                        <span class="room-arrow">↗</span>
+                    </button>
+
+
+                    <button class="room-card" data-room="letter">
+                        <span class="room-number">05</span>
+                        <span class="room-symbol">✉</span>
+                        <span class="room-title">A Letter for You</span>
+                        <span class="room-subtitle">
+                            Words from my heart
+                        </span>
+                        <span class="room-arrow">↗</span>
+                    </button>
+
+
+                    <button class="room-card" data-room="future">
+                        <span class="room-number">06</span>
+                        <span class="room-symbol">✧</span>
+                        <span class="room-title">The Next Chapter</span>
+                        <span class="room-subtitle">
+                            Our story continues
+                        </span>
+                        <span class="room-arrow">↗</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Room Placeholder -->
+
+        <section id="room-placeholder" class="room hidden">
+
+            <div class="placeholder-content">
+
+                <p class="eyebrow" id="placeholder-number">
+                    COLLECTION 01
+                </p>
+
+                <h2 id="placeholder-title">
+                    The Beginning
+                </h2>
+
+                <div class="entrance-divider">
+                    <span></span>
+                    <span class="divider-star">✦</span>
+                    <span></span>
+                </div>
+
+                <p id="placeholder-description">
+                    This collection is waiting to be filled
+                    with our memories.
+                </p>
+
+                <p class="placeholder-note">
+                    A little something is being prepared for you.
+                </p>
+
+                <button id="back-home" class="back-button">
+                    ← BACK TO THE MUSEUM
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+
+        <footer class="museum-footer">
+
+            <div class="footer-divider"></div>
+
+            <p class="footer-title">
+                THE LITTLE MUSEUM OF US
+            </p>
+
+            <p>
+                A collection made with love, for Hana.
+            </p>
+
+            <span class="footer-heart">♡</span>
+
+            <span class="footer-copyright">
+                REIVAN & HANA · 2026
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <!-- Background Music -->
+
+    <audio id="background-music" loop preload="none">
+        <source src="/music/background.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
